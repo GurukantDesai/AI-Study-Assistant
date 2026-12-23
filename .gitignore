@@ -1,0 +1,25 @@
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+
+# ChromaDB local data
+chroma-db/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
