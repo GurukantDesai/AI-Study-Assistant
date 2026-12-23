@@ -2,6 +2,7 @@ langchain-groq
 langchain
 langchain-community
 langchain-core
+chromadb
 langchain-text-splitters
 langchain-huggingface
 sentence-transformers
